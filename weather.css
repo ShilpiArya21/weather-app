@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+body{
+    background-color: aqua;
+}
+.container{
+    max-width: 1320px;
+    margin: auto;
+
+}
+.container h1{
+    font-size: 50px;
+    padding: 40px 0px;
+}
+.container form{
+    display: flex;
+
+}
+.container input{
+    flex-basis: 320px;
+    padding-left: 10px;
+    height: 40px;
+
+}
+.container button{
+    padding: 0px 25px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.MianRes{
+    width: 400px;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: white;
+
+
+}
+.MianRes h4{
+    font-size: 40px;
+
+}
